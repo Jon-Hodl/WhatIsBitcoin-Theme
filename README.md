@@ -69,3 +69,7 @@ Set each page’s template in the right sidebar under **Page Attributes → Temp
 - Glossary terms are currently hardcoded in `page-glossary.php`.
 - Books are currently hardcoded in `page-books.php`.
 - Vote 4 Bitcoin is intentionally not included in this theme.
+
+## License
+
+[MIT License](./LICENSE) — see the LICENSE file for full terms.
