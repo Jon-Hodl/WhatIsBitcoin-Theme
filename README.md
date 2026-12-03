@@ -2,6 +2,10 @@
 
 A custom dark, Bitcoin-first WordPress theme for WhatIsBitcoin.com.
 
+**Theme preview (static HTML demo):** https://jon-hodl.github.io/WhatIsBitcoin-Theme/
+
+> Note: This is a WordPress theme. The GitHub Pages preview shows the static markup; the live site runs on WordPress at [WhatIsBitcoin.com](https://www.whatisbitcoin.com).
+
 ## Brand Colors
 
 - **White:** `#ffffff`
