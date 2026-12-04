@@ -1,6 +1,6 @@
 # WhatIsBitcoin WordPress Theme
 
-A custom dark, Bitcoin-first WordPress theme for WhatIsBitcoin.com.
+A custom dark, Bitcoin-first WordPress theme for [what is bitcoin](https://www.whatisbitcoin.com).
 
 **Theme preview (static HTML demo):** https://jon-hodl.github.io/WhatIsBitcoin-Theme/
 
